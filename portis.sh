@@ -12,11 +12,11 @@ declare -A files=(
     ["paquetes.md"]="paquetes"
     ["condiciones.md"]="condiciones"
     ["agradecimientos.md"]="agradecimientos"
-    ["cpc.md"]="cpc"
-    ["ruc.md"]="ruc"
+#   ["cpc.md"]="cpc"
+#   ["ruc.md"]="ruc"
     ["submenu.md"]="submenu"
-    ["gaceta.md"]="gaceta"
-    ["revista.md"]="revista"
+#   ["gaceta.md"]="gaceta"
+#   ["revista.md"]="revista"
 )
 
 # Start creating the index.html file
