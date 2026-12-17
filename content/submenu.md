@@ -1,3 +1,1 @@
-<button class="button buttom1"><a href="#ruc" style="color: #3f50aa"> Buscador RUC.</a></button>
-<button class="button buttom1"><a href="#anr" style="color: #3f50aa"> Pre-Padrón ANR.</a></button>
-<button class="button buttom1"><a href="#gaceta" style="color: #3f50aa"> Buscador Gaceta Judicial.</a></button>
+**Aviso de mantenimiento:**  Los buscadores accesorios estuvieron generando una carga imprevista de uso de CPU. Apenas se solucione el problema ---es decir se mejores los algoritmos de búsqueda--- se lo repondrán con un diseño ---tanto visual como de código--- más adecuado.
